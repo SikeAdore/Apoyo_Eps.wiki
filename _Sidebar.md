@@ -1,2 +1,2 @@
 * [Requerimientos](Requerimientos)
-* [Casos de Uso](Casos-de-Uso)
+* [Listado de casos de uso](Casos-de-Uso)
