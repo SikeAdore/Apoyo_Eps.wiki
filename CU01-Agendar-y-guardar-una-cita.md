@@ -12,3 +12,9 @@
 |Precondiciones |Cargar la lista de los tipos de cita y las horas disponibles de cada fecha|
 |Postcondiciones |Regresar a la pantalla que lo invocó |
 |Mockup| ![AgendarCita](https://user-images.githubusercontent.com/82914965/115658033-97139280-a2fd-11eb-8283-16a7d82339c3.PNG)|
+
+## Flujo 
+|Actor |Sistema |
+|------|--------|
+|1.Registrar los datos de entrada||
+|2.Hacer click sobre el boton "Agendar Cita"||
