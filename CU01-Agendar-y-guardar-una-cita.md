@@ -1,4 +1,6 @@
 ### Agendar y guardar una cita
 ## Identificación
+|Campo|Información|
 |----|----|
-|Codigo | CU01| 
+|Código | CU01| 
+|Nombre | Agendar y guardar| 
