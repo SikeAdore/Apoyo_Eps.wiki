@@ -2,4 +2,4 @@
 
 | Código | Nombre Corto |Prioridad |
 |---|---|---|
-|[CU01](aefsdfasdfadsfasd)|Agendar y guarda una cita| Alta|
+|[CU01](CU01-Agendar-y-guardar-una-cita)|Agendar y guarda una cita| Alta|
