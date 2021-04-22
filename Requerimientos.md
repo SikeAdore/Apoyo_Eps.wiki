@@ -1,3 +1,3 @@
 | Codigo | Descripcion | Usuario | Desarrollador |
-|--------|-------------|-----------------|-------------------|
+|--------|-------------|-----------------|--------------|
 |RQ_001|Crear una cita, capturando los datos del paciente (nombre, documento), permitiendo la selección de una fecha y hora para una cita, además se debe tener la opción de elegir el tipo de cita que se requiere (medicina general, especialista, odontología, cardiología, ortopedia, neurología, oftalmología, toma de muestras, o examen especializado). Además, tener la opción de decir si el paciente es perteneciente a la EPS o no, esto mediante un botón que diga agendar cita que posteriormente guardará el registro. |Juan Diego Ducon Avila|Diego Alejandro Gomez Sotelo|
