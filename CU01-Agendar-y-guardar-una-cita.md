@@ -25,4 +25,7 @@
 ## Excepciones
 |Paso |Solución |
 |-----|---------|
-|3.||
+|3.Los datos son vacíos |3.1.No almacena|
+||3.2.Mensaje "Campos incompletos"|
+||3.3.Volver a la ventana de Agendar Cita|
+|Hacer click sobre el botón "Cancelar" |Cerrar la ventana de Agendar Cita y volver a la pantalla principal|
