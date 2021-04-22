@@ -11,4 +11,4 @@
 |Requerimiento base |RQ_001 |
 |Precondiciones |Cargar la lista de los tipos de cita y las horas disponibles de cada fecha|
 |Postcondiciones |Regresar a la pantalla que lo invocó |
-|Mockup| |
+|Mockup| ![AgendarCita](https://user-images.githubusercontent.com/82914965/115658033-97139280-a2fd-11eb-8283-16a7d82339c3.PNG)|
