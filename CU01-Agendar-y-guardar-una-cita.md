@@ -17,4 +17,12 @@
 |Actor |Sistema |
 |------|--------|
 |1.Registrar los datos de entrada||
-|2.Hacer click sobre el boton "Agendar Cita"||
+|2.Hacer click sobre el botón "Agendar Cita"|3.Validar que los datos no estén vacíos |
+||4.Validar que la fecha sea la de hoy o mayor y que la hora sea este disponible |
+||5.Persistir la información y dar el mensaje de éxito |
+||6.Regresar a la pantalla principal |
+
+## Excepciones
+|Paso |Solución |
+|-----|---------|
+|3.||
