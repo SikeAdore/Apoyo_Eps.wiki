@@ -20,13 +20,12 @@
 |1.Registrar el dato de entrada||
 |2.Hacer click sobre el botón de buscar (lupa)|3.Validar que los datos no estén vacíos |
 ||4.Buscar en la base de datos todas las citas que coincidan con el documento |
-||5.Cargar los datos de la o las citas encontradas una tabla |
-|6.Seleccionar la cita a consultar y dar click en el botón "Consultar"| 7.Cargar los datos de la cita seleccionada en una nueva ventana|
+||5.Cargar los datos de la o las citas encontradas en la tabla "Citas Agendadas" |
+|6.Seleccionar la cita a consultar de la tabla "Citas Agendadas" y dar click en el botón "Consultar" | 7.Cargar los datos de la cita seleccionada en una nueva ventana|
 
 ## Excepciones
 |Paso |Solución |
 |-----|---------|
-|3.Los datos son vacíos |3.1.No almacena|
-||3.2.Mensaje "Campos incompletos"|
-||3.3.Volver a la ventana de Agendar Cita|
-|Hacer click sobre el botón "Cancelar" |Cerrar la ventana de Agendar Cita y volver a la pantalla principal|
+|3.El dato es vacío |3.1.Noo busca|
+||3.2.Mensaje "Campo incompleto"|
+||3.3.Volver a la ventana de Consultar Cita|
