@@ -11,4 +11,6 @@
 |Requerimiento base |RQ_003 |
 |Precondiciones |N/A|
 |Postcondiciones |Mostrar en una ventana los datos de la cita |
-|Mockup| ![Capture](https://user-images.githubusercontent.com/82914965/116617622-ac8f4a80-a903-11eb-9f87-8f09ddd58756.PNG)|
+|Mockup| ![Capture](https://user-images.githubusercontent.com/82914965/116617622-ac8f4a80-a903-11eb-9f87-8f09ddd58756.PNG)
+![Consultar](https://user-images.githubusercontent.com/82914965/116617962-14459580-a904-11eb-9f17-8a9f61ae261c.PNG)
+|
