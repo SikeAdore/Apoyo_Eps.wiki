@@ -18,7 +18,8 @@
 |Actor |Sistema |
 |------|--------|
 |1.Registrar el dato de entrada||
-|2.Hacer click sobre el botón de buscar (lupa)|3.Validar que los datos no estén vacíos |
+|2.Hacer click sobre el botón de buscar (lupa)||
+||3.Validar que los datos no estén vacíos |
 ||4.Buscar en la base de datos todas las citas que coincidan con el documento |
 ||5.Cargar los datos de la o las citas encontradas en la tabla "Citas Agendadas" |
 |6.Seleccionar la cita a consultar de la tabla "Citas Agendadas" y dar click en el botón "Eliminar" ||
