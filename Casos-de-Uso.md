@@ -5,4 +5,4 @@
 |[CU01](CU01-Agendar-y-guardar-una-cita)|Agendar y guarda una cita| Alta|
 |[CU02](CU02-Consultar-una-cita)|Consultar cita |Alta |
 |[CU03](CU03-Eliminar-Cita) |Eliminar cita |Media |
-|CU04 |Modificar cita |
+|CU04 |Modificar cita |Media | 
