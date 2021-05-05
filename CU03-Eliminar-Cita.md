@@ -4,7 +4,7 @@
 |----|----|
 |Autor |SikeAdore - 21/04/2021|
 |Nombre | Eliminar Cita| 
-|Descripción |Eliminar una cita que se encuentra agendada de un paciente mediante el documento de identidad del paciente. | 
+|Descripción |Consultar la o las citas que se encuentran agendadas de un paciente mediante el documento de identidad del paciente. Seleccionar la cita deseada y eliminarla. | 
 |Datos de entrada |Documento de identidad del paciente|
 |Datos de salida |N/A |
 |Actor |Usuario |
@@ -17,7 +17,7 @@
 ## Flujo 
 |Actor |Sistema |
 |------|--------|
-|1.Registrar el dato de entrada||
+|1.Ingresar el dato de entrada (Documento de identidad del paciente)||
 |2.Hacer click sobre el botón de buscar (lupa)||
 ||3.Validar que los datos no estén vacíos |
 ||4.Buscar en la base de datos todas las citas que coincidan con el documento |
