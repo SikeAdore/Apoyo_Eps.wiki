@@ -11,8 +11,8 @@
 |Requerimiento base |RQ_007 |
 |Precondiciones |N/A|
 |Postcondiciones |Guardar las modificaciones hechas en una cita |
-|Mockup| ![Capture](https://user-images.githubusercontent.com/82914965/116617622-ac8f4a80-a903-11eb-9f87-8f09ddd58756.PNG)|
-|Mockup ventana mostrar datos|![Consultar](https://user-images.githubusercontent.com/82914965/116617962-14459580-a904-11eb-9f17-8a9f61ae261c.PNG)|
+|Mockup| ![image](https://user-images.githubusercontent.com/82914965/117736215-bdba4000-b1bc-11eb-8b28-88381c2106c0.png)|
+
 
 ## Flujo 
 |Actor |Sistema |
