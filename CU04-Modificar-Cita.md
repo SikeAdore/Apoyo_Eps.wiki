@@ -4,7 +4,7 @@
 |----|----|
 |Autor |SikeAdore - 21/04/2021|
 |Nombre |Modificar una cita| 
-|Descripción |Modificar una cita que se encuentra agendada de un paciente, permitiendo el cambio de nombre, documento fecha, hora, especialidad y si pertenece o no a la EPS. | 
+|Descripción |Consultar la o las citas que se encuentran agendadas de un paciente mediante el documento de identidad del paciente. Seleccionar una cita que se encuentra agendada de un paciente, permitiendo el cambio de nombre, documento fecha, hora, especialidad y si pertenece o no a la EPS. | 
 |Datos de entrada |Documento de identidad del paciente, nombre, fecha, hora, especialidad, si pertenece o no a la EPS|
 |Datos de salida |N/A |
 |Actor |Usuario |
