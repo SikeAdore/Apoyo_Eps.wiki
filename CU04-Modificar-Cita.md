@@ -27,11 +27,17 @@
 |8.Registrar los datos a modificar (Documento de identidad del paciente, nombre, fecha, hora, especialidad, si pertenece o no a la EPS)||
 |9.Dar click sobre el botón "Guardar"||
 ||10.Validar que los datos no estan vacíos|
+||11.Validar que la fecha sea la de hoy o mayor y que la hora sea este disponible |
+||12.Persistir la información y dar el mensaje de éxito |
+||13.Regresar a la pantalla principal |
 
 
 ## Excepciones
 |Paso |Solución |
 |-----|---------|
-|3.El dato es vacío |3.1.Noo busca|
+|3.El dato es vacío (ventana consulta) |3.1.Noo busca|
 ||3.2.Mensaje "Campo incompleto"|
 ||3.3.Volver a la ventana de Consultar Cita|
+|4.El dato es vacío (ventana consulta) |3.1.Noo busca|
+||4.2.Mensaje "Campo incompleto"|
+||4.3.Volver a la ventana de Modificar Cita|
