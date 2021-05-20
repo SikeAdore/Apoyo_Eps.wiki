@@ -6,4 +6,4 @@ _Desarrollo de software que permite agendar una cita en una EPS determinada, per
 | -------|------------|
 |JDK|1.8 o superior| 
 
-### Desarrollador Diego A. Gomez Sotelo
+### Desarrollador: Diego A. Gomez Sotelo
